@@ -7,7 +7,8 @@
 * **Deep Learning (DL):** A specialized subset of ML that uses multi-layered artificial neural networks to automatically extract complex patterns from large volumes of unstructured data like images, audio, and text.
 
 ### How AI, ML, and DL Are Related
-'''text
+
+```text
 +-------------------------------------------------------+
 | Artificial Intelligence (AI)                          |
 |  +-------------------------------------------------+  |
@@ -17,6 +18,7 @@
 |  |  +-------------------------------------------+  |  |
 |  +-------------------------------------------------+  |
 +-------------------------------------------------------+
+```
 
 #### Why Learning ML Is Useful Today
 Modern industries collect massive amounts of data every second. Machine Learning enables organizations to automate complex analytical decisions, detect subtle patterns that humans miss, and build scalable, data-driven solutions across healthcare, finance, and environmental monitoring.
